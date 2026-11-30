@@ -1,5 +1,7 @@
 # Experimental native InfiltratorFS UEFI EFI filesystem driver
 
+> **Historical standalone firmware adapter.** The InfiltratorOS production target is the freestanding profile of the canonical Common V2 shared object in `module/`. The source and evidence below describe the recovered EFI adapter, not a second production provider or a claim of current BOOT integration.
+
 **Owner: InfiltratorFS.** This is the recovered GNU-EFI / FSW adapter from Boot and subsequently Filesystems, brought back under the only authoritative owner of the InfiltratorFS format. The driver is not a separate filesystem parser or plugin owned by Filesystems. It uses the *current* `include/infilfs/` and `src/` Format 0.19 portable reader from this repository at build time.
 
 Historical basis: Filesystems commit `82c6dfbc919a9d42df82db745705f9993aee63d0` at `firmware/uefi/filesystems/`, with third-party licence text retained under `uefi/filesystems/`. An InfiltratorFS binary was once published from Boot v0.1.18, but hardware tests did **not** qualify it for normal use. That historical source depended on **Format 0.18**; this adapter now compiles against the repo's Format 0.19 sources instead of an obsolete vendored implementation.
