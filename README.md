@@ -10,7 +10,7 @@ InfiltratorFS is a clean-sheet, platform-neutral general-purpose filesystem. The
 
 **Release identity:** [`CMakeLists.txt`](CMakeLists.txt)<br>
 **On-disk format:** 0.19<br>
-**Published releases:** [GitHub Releases](https://github.com/Infiltrator-Projects/InfiltratorFS/releases)<br>
+**Published release:** [v0.19.44](https://github.com/Infiltrator-Projects/InfiltratorFS/releases/tag/v0.19.44); main development version: 0.19.45<br>
 **Shared foundation:** Libraries 1.19.93<br>
 
 The Manager consumes the complete Libraries 1.19.93 appearance contract: **Day** is the white Infiltrator palette, **Night** is the layered Linux MBLink reference palette (canvas, titlebar, graphite surfaces, semantic state colours and canonical blue accent), and **System** follows the host light/dark preference by selecting exactly one of those two palettes.
@@ -24,9 +24,12 @@ The experimental Common V2 module in `module/` uses the portable Format 0.19
 engine for filesystem reads and writes. One shared object contains both the
 hosted implementation and the freestanding BOOT profile. Disposable-image tests exercise
 transactional writes and injected I/O failures. The historical BOOT firmware bridge was
-read-only. Current BOOT v0.1.642 does not contain the generic Common V2 loader;
-restoration and exact-source QEMU/OVMF qualification are required before the
-module is packaged or qualified for production upgrades or physical firmware.
+read-only. BOOT v0.1.642 was recorded without the generic Common V2 loader. Current
+integration must be established by exact-source QEMU/OVMF qualification before
+the provider is packaged or qualified for production upgrades or physical
+firmware. For InfiltratorOS, the Common V2 shared object is the canonical
+provider; the separately qualified native operating-system adapters are not
+fallback providers.
 
 ## Engineering ethos
 
