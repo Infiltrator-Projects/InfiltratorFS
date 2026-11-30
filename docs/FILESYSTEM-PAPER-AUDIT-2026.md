@@ -1,6 +1,6 @@
 # 2026 Filesystem Research Cross-Check
 
-This note records the September 2026 forensic cross-check of the current
+This note records the September 2026 forensic cross-check of the then-current
 InfiltratorFS Format 0.18 Linux implementation against the failure modes
 described in the filesystem papers and advisories reviewed during development.
 It records code invariants and remediation, not a claim that InfiltratorFS
