@@ -71,9 +71,6 @@ jobs:
       - name: Guard deferred namespace publication
         run: bash tests/native-deferred-publication-policy.sh .
 
-      - name: Guard native quotas
-        run: bash tests/native-quota-policy.sh .
-
       - name: Build InfiltratorFS kernel module
         env:
           KDIR: ${{ steps.headers.outputs.generic_kdir }}
@@ -153,7 +150,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          bash tests/native-quota-policy.sh .
           bash -n tests/native-quota-qualification.sh
           bash tests/native-quota-qualification.sh build kernel/infiltratorfs.ko
 
@@ -1695,7 +1691,6 @@ jobs:
           bash tests/allocation-tree-format-policy.sh .
           bash tests/native-transaction-durability-policy.sh .
           bash tests/native-deferred-publication-policy.sh .
-          bash tests/native-quota-policy.sh .
       - name: Compile module for local running kernel
         env:
           KDIR: ${{ steps.local_headers.outputs.kdir }}

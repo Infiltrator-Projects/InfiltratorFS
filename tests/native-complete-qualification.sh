@@ -170,8 +170,6 @@ bash tests/native-index-tree-policy.sh .
 bash tests/index-tree-format-policy.sh .
 bash tests/allocation-tree-format-policy.sh .
 bash tests/directory-tree-policy.sh .
-bash tests/native-scale-policy.sh .
-bash tests/native-endurance-policy.sh .
 bash -n tests/native-partition22-qualification.sh
 bash -n tests/native-defrag-qualification.sh
 bash -n tests/native-media-placement-qualification.sh

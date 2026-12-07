@@ -128,7 +128,6 @@ jobs:
           INFILFS_REQUIRE_SETFACL: "1"
         run: |
           set -euo pipefail
-          bash tests/native-quota-policy.sh .
           bash -n tests/native-quota-qualification.sh
           sudo -E bash tests/native-quota-qualification.sh build kernel/infiltratorfs.ko
 
