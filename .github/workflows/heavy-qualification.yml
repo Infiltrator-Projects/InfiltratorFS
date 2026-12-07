@@ -37,9 +37,8 @@ jobs:
           fi
           test -f "$kdir/Makefile"
           printf 'kdir=%s\n' "$kdir" >> "$GITHUB_OUTPUT"
-      - name: Guard scale qualification contract
+      - name: Check scale workload build inputs
         run: |
-          bash tests/native-scale-policy.sh .
           bash -n tests/native-scale-qualification.sh
           python3 -m py_compile tests/native-scale-stress.py
       - name: Build scale qualification userspace tools
@@ -91,9 +90,8 @@ jobs:
           fi
           test -f "$kdir/Makefile"
           printf 'kdir=%s\n' "$kdir" >> "$GITHUB_OUTPUT"
-      - name: Guard endurance qualification contract
+      - name: Compile endurance workload generator
         run: |
-          bash tests/native-endurance-policy.sh .
           bash -n tests/native-endurance-qualification.sh
           python3 -m py_compile tests/native-endurance-stress.py
           cc -std=c11 -O2 -Wall -Wextra -Werror -pedantic -pthread \

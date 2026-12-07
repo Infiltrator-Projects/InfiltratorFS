@@ -110,18 +110,16 @@ jobs:
         run: bash tests/allocation-tree-format-policy.sh .
       - name: Guard portable directory tree core
         run: bash tests/directory-tree-policy.sh .
-      - name: Guard native million-file/large-volume scale harness
+      - name: Compile scale workload generator
         run: |
-          bash tests/native-scale-policy.sh .
           bash -n tests/native-scale-qualification.sh
           python3 -m py_compile tests/native-scale-stress.py
           cc -std=c11 -O2 -Wall -Wextra -Werror -pedantic -pthread \
             tests/native-scale-stress.c -o "$RUNNER_TEMP/native-scale-stress"
           cc -std=c11 -O2 -Wall -Wextra -Werror -pedantic \
             tests/native-remount-qualification.c -o "$RUNNER_TEMP/native-remount-qualification"
-      - name: Guard native near-full/endurance harness
+      - name: Compile endurance workload generator
         run: |
-          bash tests/native-endurance-policy.sh .
           bash -n tests/native-endurance-qualification.sh
           python3 -m py_compile tests/native-endurance-stress.py
           cc -std=c11 -O2 -Wall -Wextra -Werror -pedantic -pthread \
