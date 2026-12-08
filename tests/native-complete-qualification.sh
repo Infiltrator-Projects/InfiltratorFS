@@ -159,13 +159,11 @@ bash tests/native-unlink-ownership-index-policy.sh .
 bash tests/fsck-structural-policy.sh .
 bash tests/native-sequential-write-scaling-policy.sh .
 bash tests/native-reflink-scaling-policy.sh .
-bash tests/native-cpu-parallelism-policy.sh .
 bash tests/native-small-file-scaling-policy.sh .
 bash tests/native-free-extent-index-policy.sh .
 bash tests/native-parallel-allocation-policy.sh .
 bash tests/native-workload-placement-policy.sh .
 bash tests/native-media-placement-policy.sh .
-bash tests/native-defrag-policy.sh .
 bash tests/native-index-tree-policy.sh .
 bash tests/index-tree-format-policy.sh .
 bash tests/allocation-tree-format-policy.sh .

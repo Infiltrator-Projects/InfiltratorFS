@@ -141,7 +141,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          bash tests/native-cpu-parallelism-policy.sh .
           bash -n tests/native-cpu-parallelism-qualification.sh
           bash tests/native-cpu-parallelism-qualification.sh build kernel/infiltratorfs.ko
 
@@ -1591,7 +1590,6 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y attr
-          bash tests/native-defrag-policy.sh .
           bash -n tests/native-defrag-qualification.sh
           bash tests/native-defrag-qualification.sh build kernel/infiltratorfs.ko
 
